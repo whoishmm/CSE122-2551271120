@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #ededed;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.promo {
+  max-width: 1240px;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+.promo-head h1 {
+  margin: 0;
+  padding: 18px 20px;
+  background: #c8102e;
+  color: #ffffff;
+  font-size: 1.7rem;
+  text-align: center;
+}
+
+.promo-sub {
+  margin: 0;
+  padding: 12px 20px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-weight: bold;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.promo-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 26px 30px 10px;
+}
+
+.promo-body::before {
+  content: "";
+  grid-column: 1;
+  border-right: 1px solid #d9d9d9;
+}
+
+.promo-col-right {
+  grid-column: 2;
+  padding-left: 34px;
+  overflow: hidden;
+}
+
+img {
+  float: right;
+  width: 210px;
+  margin: 0 0 14px 20px;
+  border-radius: 4px;
+}
+
+.promo h2 {
+  clear: none;
+  margin: 0 0 10px;
+  color: #c8102e;
+  font-size: 1.15rem;
+}
+
+.promo h2::before {
+  content: "\25A1";
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+
+.promo-col-right h2 + ul + h2 {
+  margin-top: 22px;
+}
+
+.promo ul {
+  margin: 0 0 6px;
+  padding-left: 26px;
+}
+
+.promo li {
+  margin-bottom: 10px;
+}
+
+.promo-prizes {
+  padding: 8px 30px 34px;
+  max-width: 50%;
+}
+
+@media (max-width: 720px) {
+  .promo-body {
+    grid-template-columns: 1fr;
+    padding: 20px 18px 6px;
+  }
+
+  .promo-body::before {
+    display: none;
+  }
+
+  .promo-col-right {
+    grid-column: 1;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .promo-img {
+    width: 150px;
+    margin-left: 14px;
+  }
+
+  .promo-prizes {
+    padding: 0 18px 26px;
+  }
+}
