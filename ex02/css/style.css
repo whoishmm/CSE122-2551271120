@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: #f1f1f1;
+  padding: 30px 15px;
+}
+
+.tour {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #C9A227, #A8861B);
+  color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  padding: 40px 45px;
+}
+
+.tour h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+  margin-bottom: 30px;
+}
+
+.tour img {
+  float: right;
+  width: 320px;
+  max-width: 45%;
+  margin: 5px 0 20px 30px;
+  border: 3px solid #FFFFFF;
+  border-radius: 4px;
+}
+
+.tour p {
+  text-align: justify;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.tour::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@media (max-width: 760px) {
+  .tour {
+    padding: 25px 20px;
+  }
+
+  .tour h1 {
+    font-size: 1.6rem;
+  }
+
+  .tour img {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 20px 0;
+  }
+
+  .tour p {
+    font-size: 1.05rem;
+  }
+}
