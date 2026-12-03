@@ -1,6 +1,6 @@
 * {
-  margin: 0;
-  padding: 0;
+  margin: 0;              /*xoa bo nen 4 phia */  
+  padding: 0;               /*khoang cach cả 4 phía  = 0 */
   box-sizing: border-box;
 }
 
@@ -10,24 +10,23 @@ body {
   padding: 30px 15px;
 }
 
-.poem {
+.noidung {
   max-width: 900px;
-  margin: 0 auto;
   background: #FFFDE7;
-  border: 1px solid #9E9E9E;
+  border: 1px solid #9E9E9E; /*kieu vien ->do day -> kieu vien ->mau */
   padding: 40px 30px;
   text-align: center;
 }
 
-.poem h1 {
+.noidung h1 {
   width: 100%;
   background: #FFD9E6;
   color: #D40000;
   font-weight: bold;
   font-size: 2.5rem;
-  padding: 12px 0;
+  padding: 12px;
   text-align: center;
-  margin-bottom: 35px;
+  margin-bottom: 35px; /*khoang trống dưới thẻ h1*/
 }
 
 .khoxanh p {
@@ -48,7 +47,6 @@ body {
 
 hr {
   width: 55%;
-  border: none;
   border-top: 2px solid #0033CC;
   margin: 30px auto;
 }
