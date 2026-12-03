@@ -1,7 +1,7 @@
 * {
-  margin: 0;              /*xoa bo nen 4 phia */  
-  padding: 0;               /*khoang cach cả 4 phía  = 0 */
-  box-sizing: border-box;
+   margin: 0;      /* Xóa khoảng cách mặc định */
+    padding: 0;     /* Xóa khoảng đệm mặc định */
+    box-sizing: border-box; /* Tính kích thước bao gồm cả viền và padding */
 }
 
 body {
