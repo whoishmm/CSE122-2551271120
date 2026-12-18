@@ -27,11 +27,10 @@ Mỗi thư mục bài tập có dạng:
 ```
 exNN/
 ├── index.html        # Trang chính của bài
-├── css/style.css     # CSS riêng của bài (ex01 – ex11)
+├── css/style.css     # CSS riêng của bài
+├── js/script.js      # JavaScript riêng (chỉ ex20, ex22)
 └── images/           # Ảnh dùng trong bài (nếu có)
 ```
-
-Riêng `ex18` – `ex24` phần CSS (và JS ở `ex22`) được viết trực tiếp trong `index.html`.
 
 ## Cách chạy
 
