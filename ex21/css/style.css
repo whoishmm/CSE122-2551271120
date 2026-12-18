@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Tahoma, sans-serif;
+  background: #f2f2f2;
+  color: #212121;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu   content ads";
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, .15);
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 24px;
+  background-color: #C62828;
+  /* background-image: url("images/Nen_banner.jpg"); */
+  background-repeat: repeat-x;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.banner-logo {
+  width: 64px;
+  height: auto;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 2px;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, .45);
+}
+
+.menu {
+  grid-area: menu;
+  background-image: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  border-bottom: 1px solid rgba(255, 255, 255, .18);
+}
+
+.menu a {
+  display: block;
+  padding: 14px 12px;
+  color: #ffffff;
+  font-size: .95rem;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: background-color .25s, padding-left .25s;
+}
+
+.menu a:hover,
+.menu a.active {
+  background-color: rgba(0, 0, 0, .28);
+  padding-left: 18px;
+}
+
+.content {
+  grid-area: content;
+  padding: 22px 26px 40px;
+  background: #ffffff;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+}
+
+.content h2 {
+  margin: 6px 0 20px;
+  color: #C62828;
+  font-size: 1.6rem;
+}
+
+.submenu {
+  background: #FFE082;
+  border-radius: 10px;
+  padding: 6px 18px;
+  margin-bottom: 26px;
+}
+
+.submenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 34px;
+}
+
+.submenu li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 1.05rem;
+  color: #1f1f1f;
+}
+
+.submenu li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #1f1f1f;
+  font-weight: bold;
+}
+
+.box {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 22px 26px 30px;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
+}
+
+.box .lead {
+  margin: 0 0 22px;
+  font-size: 1.1rem;
+}
+
+.box .center {
+  margin: 0;
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.ads {
+  grid-area: ads;
+  padding: 18px 12px;
+  background: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ads a {
+  display: block;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.ads img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "content"
+      "ads";
+  }
+
+  .content {
+    border-left: none;
+    border-right: none;
+  }
+
+  .menu li {
+    border-bottom: 1px solid rgba(255, 255, 255, .18);
+  }
+
+  .ads {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .ads a {
+    flex: 1 1 160px;
+  }
+
+  .banner h1 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .submenu ul {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ads {
+    flex-direction: column;
+  }
+}
