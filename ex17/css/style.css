@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(194, 65, 12, 0.12);
+  padding: 32px;
+}
+
+.card-header h1 {
+  margin: 0;
+  color: #c2410c;
+  font-size: 1.8rem;
+}
+
+.card-header p {
+  margin: 8px 0 24px;
+  color: #6b7280;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+}
+
+.field input.invalid {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.field input.valid {
+  border-color: #16a34a;
+  background: #ffffff;
+}
+
+.message {
+  margin: 6px 0 0;
+  min-height: 20px;
+  font-size: 0.95rem;
+  color: #dc2626;
+}
+
+.message.ok {
+  color: #16a34a;
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #c2410c;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: #9a3412;
+}
+
+.success-note {
+  text-align: center;
+  font-weight: 600;
+}
+
+.success-note.ok {
+  color: #16a34a;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px;
+  }
+
+  .card-header h1 {
+    font-size: 1.5rem;
+  }
+}
