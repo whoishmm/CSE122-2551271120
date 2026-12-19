@@ -2,15 +2,17 @@
 
 ## Giới thiệu
 
-Repository tổng hợp các bài tập thực hành môn **CSE122 – Web cơ bản**, gồm 18 bài: `ex01`–`ex11` và `ex18`–`ex24`.
+Repository tổng hợp các bài tập thực hành môn **CSE122 – Web cơ bản**, gồm 24 bài: `ex01`–`ex24`.
 Mỗi bài là một trang web hoàn chỉnh viết bằng HTML + CSS (một số bài có thêm JavaScript), rèn luyện các kỹ năng:
 
 - Định dạng văn bản, thơ, danh sách (`ex01`, `ex18`)
-- Bảng biểu và bảng giá (`ex06`, `ex24`)
-- Hình ảnh, thư viện ảnh với `figure` / `figcaption` (`ex11`, `ex23`)
+- Bảng biểu và bảng giá (`ex06`, `ex12`, `ex24`)
+- Hình ảnh, thư viện ảnh với `figure` / `figcaption` (`ex11`, `ex14`, `ex23`)
+- Đồng hồ số ghép từ ảnh chữ số (`ex13`)
 - Biểu mẫu liên hệ (`ex10`)
 - Bố cục trang nhiều vùng (`ex21`)
 - CSS Filter (`ex20`), CSS Variables + JavaScript cho chế độ Sáng / Tối (`ex22`)
+- JavaScript thuần: máy tính đơn giản, danh sách việc cần làm, kiểm tra biểu mẫu (`ex15`–`ex17`)
 - Trang giới thiệu địa danh, công ty, sản phẩm (`ex02`–`ex05`, `ex07`–`ex09`, `ex19`)
 
 ## Cấu trúc
@@ -18,8 +20,7 @@ Mỗi bài là một trang web hoàn chỉnh viết bằng HTML + CSS (một s�
 ```
 CSE-2551271120/
 ├── README.md
-├── ex01/ ... ex11/        # Bài tập phần 1
-└── ex18/ ... ex24/        # Bài tập phần 2
+└── ex01/ ... ex24/        # Mỗi thư mục là một bài tập
 ```
 
 Mỗi thư mục bài tập có dạng:
@@ -70,6 +71,12 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 | [ex09](ex09/index.html) | Hồ sơ cá nhân | — |
 | [ex10](ex10/index.html) | Trang liên hệ (biểu mẫu HTML) | — |
 | [ex11](ex11/index.html) | Thư viện ảnh (figure / figcaption) | <img src="ex11/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex12](ex12/index.html) | In lịch | <img src="ex12/images/Nen.gif" width="180"> |
+| [ex13](ex13/index.html) | Đồng hồ số | <img src="ex13/images/00.gif" width="180"> |
+| [ex14](ex14/index.html) | 6 kỳ quan thiên nhiên Việt Nam | <img src="ex14/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex15](ex15/index.html) | Máy tính đơn giản | — |
+| [ex16](ex16/index.html) | Danh sách việc cần làm | — |
+| [ex17](ex17/index.html) | Kiểm tra biểu mẫu bằng JavaScript | — |
 | [ex18](ex18/index.html) | Trang bài viết kèm danh sách | <img src="ex18/images/Diendien.jpg" width="180"> |
 | [ex19](ex19/index.html) | Trang giới thiệu địa danh | <img src="ex19/images/muine.jpg" width="180"> |
 | [ex20](ex20/index.html) | Hiệu ứng ảnh với CSS Filter | <img src="ex20/images/hoahong.gif" width="180"> |
