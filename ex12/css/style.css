@@ -1,0 +1,177 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+min-height: 100vh;
+padding: 32px 16px;
+background: #eef2f6 url("images/Nen.gif") repeat;
+font-family: 'Times New Roman', Times, serif;
+color: #222;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+}
+
+.wrapper {
+width: 100%;
+max-width: 760px;
+background-color: #ffffff;
+border-radius: 18px;
+box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+padding: 28px 26px 30px;
+}
+
+.calendar {
+border: 1px solid #ccc;
+border-radius: 12px;
+background-color: #ffffff;
+padding: 18px 12px 22px;
+text-align: center;
+font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.calendar__year {
+margin: 0;
+font-size: 22px;
+font-weight: 700;
+color: #c62828;
+}
+
+.calendar__month {
+margin: 2px 0 10px;
+font-size: 30px;
+font-weight: 700;
+color: #1565c0;
+}
+
+.calendar__day {
+margin: 0;
+font-size: 52px;
+line-height: 1.05;
+font-weight: 700;
+color: #c62828;
+}
+
+.calendar__weekday {
+margin: 0;
+font-size: 18px;
+font-weight: 700;
+color: #1565c0;
+}
+
+.greeting {
+margin: 22px 0 20px;
+text-align: center;
+font-family: 'Times New Roman', Times, serif;
+font-size: 26px;
+font-style: italic;
+font-weight: 700;
+color: #c62828;
+}
+
+.date-form {
+border: 3px solid #1565c0;
+border-radius: 14px;
+padding: 18px 16px;
+display: flex;
+flex-wrap: wrap;
+gap: 16px;
+align-items: flex-end;
+justify-content: center;
+}
+
+.field {
+display: flex;
+flex-direction: column;
+gap: 6px;
+flex: 1 1 120px;
+max-width: 150px;
+}
+
+.field label {
+font-size: 20px;
+text-align: center;
+color: #111;
+}
+
+.field input {
+width: 100%;
+padding: 12px 10px;
+font-size: 20px;
+text-align: center;
+color: #111;
+background-color: #ffffff;
+border: 1px solid #b7b7b7;
+border-radius: 8px;
+}
+
+.field input:focus {
+outline: 2px solid #1565c0;
+outline-offset: 1px;
+}
+
+.btn-print {
+flex: 0 0 auto;
+min-width: 120px;
+padding: 14px 22px;
+font-size: 20px;
+line-height: 1.15;
+color: #ffffff;
+background-color: #546e7a;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.btn-print:hover {
+background-color: #455a64;
+}
+
+.btn-print:active {
+transform: translateY(1px);
+}
+
+.error {
+margin: 12px 0 0;
+min-height: 22px;
+text-align: center;
+font-size: 15px;
+color: #c62828;
+}
+
+@media (max-width: 600px) {
+body {
+padding: 16px 10px;
+}
+
+.wrapper {
+padding: 20px 14px 24px;
+}
+
+.calendar__month {
+font-size: 24px;
+}
+
+.calendar__day {
+font-size: 52px;
+}
+
+.greeting {
+font-size: 21px;
+}
+
+.date-form {
+gap: 12px;
+}
+
+.field {
+flex: 1 1 45%;
+max-width: none;
+}
+
+.btn-print {
+flex: 1 1 100%;
+}
+}
