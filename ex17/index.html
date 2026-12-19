@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 17 — Kiểm tra biểu mẫu bằng JavaScript</title>
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <h1>Đăng ký tài khoản</h1>
+      <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+    </header>
+
+    <form id="register-form" class="register-form" novalidate>
+      <div class="field">
+        <label for="fullname">Họ và tên</label>
+        <input type="text" id="fullname" name="fullname" autocomplete="name">
+        <p class="message" id="fullname-msg" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+        <p class="message" id="email-msg" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Mật khẩu</label>
+        <input type="password" id="password" name="password" autocomplete="new-password">
+        <p class="message" id="password-msg" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="confirm">Xác nhận mật khẩu</label>
+        <input type="password" id="confirm" name="confirm" autocomplete="new-password">
+        <p class="message" id="confirm-msg" aria-live="polite"></p>
+      </div>
+
+      <button type="submit" class="btn-submit">Đăng ký</button>
+      <p class="message success-note" id="form-note" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>
