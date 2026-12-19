@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 16 — Danh sách việc cần làm</title>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Danh sách việc cần làm</h1>
+      <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+    </header>
+
+    <section class="app-body" aria-label="Thêm việc mới">
+      <form id="todo-form" class="todo-form">
+        <label class="visually-hidden" for="todo-input">Nội dung công việc</label>
+        <input type="text" id="todo-input" name="todo-input" placeholder="Ví dụ: Hoàn thành bài tập Lập trình Web" autocomplete="off">
+        <button type="submit" id="add-btn" class="btn-add">Thêm</button>
+      </form>
+    </section>
+
+    <section class="app-list" aria-label="Danh sách công việc">
+      <ul id="todo-list" class="todo-list">
+        <li class="todo-item done">
+          <button type="button" class="todo-check" aria-pressed="true" aria-label="Đánh dấu hoàn thành"></button>
+          <span class="todo-text">Đọc chương HTML5 cơ bản</span>
+          <button type="button" class="btn-delete">Xoá</button>
+        </li>
+        <li class="todo-item">
+          <button type="button" class="todo-check" aria-pressed="false" aria-label="Đánh dấu hoàn thành"></button>
+          <span class="todo-text">Làm bài tập CSS Grid</span>
+          <button type="button" class="btn-delete">Xoá</button>
+        </li>
+        <li class="todo-item">
+          <button type="button" class="todo-check" aria-pressed="false" aria-label="Đánh dấu hoàn thành"></button>
+          <span class="todo-text">Quay video OBS nộp bài</span>
+          <button type="button" class="btn-delete">Xoá</button>
+        </li>
+      </ul>
+      <p id="todo-count" class="todo-count">Còn 2 việc chưa hoàn thành</p>
+    </section>
+  </main>
+</body>
+</html>
