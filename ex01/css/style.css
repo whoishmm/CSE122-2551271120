@@ -1,50 +1,78 @@
+:root {
+  --page-bg: #ffffff;
+  --bg: #FFFDE7;
+  --border: #9E9E9E;
+  --title-bg: #FFD9E6;
+  --title: #D40000;
+  --blue: #0033CC;
+  --pad-y: 40px;
+  --pad-x: 30px;
+}
+
 * {
   margin: 0;
-padding: 0; /*khoang cach cả 4 phía = 0 */
-box-sizing: border-box;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-font-family: 'Times New Roman', Times, serif;
-background: #ffffff;
-padding: 30px 15px;
+  font-family: 'Times New Roman', Times, serif;
+  background: var(--page-bg);
+  padding: 30px 15px;
 }
 
 .noidung {
-max-width: 640px;
-margin: 0 auto;
-background: #FFFDE7;
-border: 1px solid #9E9E9E;
-padding: 40px 30px;
-text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: var(--pad-y) var(--pad-x);
+  text-align: center;
 }
 
 .noidung h1 {
-margin: -40px -30px 35px;
-background: #FFD9E6;
-color: #D40000;
-font-weight: bold;
-font-size: 2.5rem;
-padding: 12px 0;
-text-align: center;
+  margin: calc(var(--pad-y) * -1) calc(var(--pad-x) * -1) 35px;
+  background: var(--title-bg);
+  color: var(--title);
+  font-weight: bold;
+  font-size: 2.5rem;
+  padding: 12px 0;
+  text-align: center;
+}
+
+.khoxanh p,
+.khodo p {
+  font-style: italic;
+  font-size: 1.4rem;
+  line-height: 1.9;
 }
 
 .khoxanh p {
-color: #0033CC;
-font-style: italic;
-font-size: 1.4rem;
-line-height: 1.9;
+  color: var(--blue);
 }
 
 .khodo p {
-color: #D40000;
-font-style: italic;
-font-size: 1.4rem;
-line-height: 1.9;
+  color: var(--title);
 }
 
 hr {
-width: 55%;
-border-top: 2px solid #0033CC;
-margin: 30px auto;
+  width: 55%;
+  border-top: 2px solid var(--blue);
+  margin: 30px auto;
+}
+
+@media (max-width: 700px) {
+  :root {
+    --pad-y: 24px;
+    --pad-x: 16px;
+  }
+
+  .noidung h1 {
+    font-size: 1.8rem;
+  }
+
+  .khoxanh p,
+  .khodo p {
+    font-size: 1.15rem;
+  }
 }
