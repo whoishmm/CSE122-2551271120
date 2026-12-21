@@ -1,64 +1,28 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bài 14 - 6 kỳ quan thiên nhiên Việt Nam</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 14 - Trang chuyên đề giới thiệu 6 kỳ quan thiên nhiên Việt Nam dạng lưới thẻ kết xuất bằng JavaScript.">
+  <title>Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="banner">
-<h1>6 kỳ quan thiên nhiên Việt Nam</h1>
-</header>
-<main>
-<p class="intro">Việt Nam sở hữu nhiều kỳ quan thiên nhiên được thế giới công nhận — từ vịnh biển, hang động đến núi cao và miền sông nước.</p>
-<section class="wonders" aria-label="Danh sách sáu kỳ quan thiên nhiên Việt Nam">
-<article class="wonder">
-<img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long với những đảo đá vôi">
-<div class="wonder__text">
-<h2>1. Vịnh Hạ Long</h2>
-<p>Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.</p>
-</div>
-</article>
-<article class="wonder">
-<img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng với hố sụt và thảm thực vật">
-<div class="wonder__text">
-<h2>2. Hang Sơn Đoòng</h2>
-<p>Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.</p>
-</div>
-</article>
-<article class="wonder">
-<img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc chảy nhiều tầng">
-<div class="wonder__text">
-<h2>3. Thác Bản Giốc</h2>
-<p>Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.</p>
-</div>
-</article>
-<article class="wonder">
-<img src="images/4-fansipan.jpg" alt="Đỉnh Fansipan trên mây">
-<div class="wonder__text">
-<h2>4. Fansipan</h2>
-<p>"Mái nhà Đông Dương", cao 3.147 m, thuộc Lào Cai.</p>
-</div>
-</article>
-<article class="wonder">
-<img src="images/5-mekong.jpg" alt="Thuyền hàng trên sông ở đồng bằng sông Cửu Long">
-<div class="wonder__text">
-<h2>5. Đồng bằng sông Cửu Long</h2>
-<p>Vựa lúa, miệt vườn sông nước trù phú miền Nam.</p>
-</div>
-</article>
-<article class="wonder">
-<img src="images/6-phong-nha.jpg" alt="Nhũ đá trong động Phong Nha">
-<div class="wonder__text">
-<h2>6. Động Phong Nha</h2>
-<p>Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.</p>
-</div>
-</article>
-</section>
-</main>
-<footer class="page-footer">
-<p>Bài 14 — Lập trình Web — HTML5 / CSS3</p>
-</footer>
+  <div class="page-wrapper">
+    <header>
+      <h1>6 kỳ quan thiên nhiên Việt Nam</h1>
+    </header>
+
+    <main>
+      <p class="dan-nhap">Việt Nam sở hữu nhiều kỳ quan thiên nhiên được thế giới công nhận — từ vịnh biển, hang động đến núi cao và miền sông nước.</p>
+      <div class="luoi-ky-quan" id="luoi-ky-quan" role="region" aria-label="Danh sách 6 kỳ quan thiên nhiên Việt Nam"></div>
+      <noscript>
+        <p class="noscript-note">Vui lòng bật JavaScript để xem lưới 6 kỳ quan — các thẻ được kết xuất bởi <code>js/script.js</code>.</p>
+      </noscript>
+    </main>
+  </div>
+
+  <script src="js/script.js" defer></script>
 </body>
 </html>
