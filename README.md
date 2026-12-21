@@ -49,7 +49,7 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 
 ## Tác giả
 
-- **Họ và tên:** _(điền họ tên của bạn)_
+- **Họ và tên:** _Trần Phong Hải Anh_
 - **MSSV:** 2551271120
 - **Môn học:** CSE122 – Web cơ bản
 - **GitHub:** [whoishmm](https://github.com/whoishmm)

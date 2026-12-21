@@ -130,7 +130,7 @@ header h1 {
   }
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --color-page-bg: #0f172a;
     --color-surface: #1e293b;
@@ -138,4 +138,4 @@ header h1 {
     --color-text: #cbd5e1;
     --color-green-dark: #86efac;
   }
-}
+} */
