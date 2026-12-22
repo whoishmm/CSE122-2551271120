@@ -2,25 +2,26 @@
 
 ## Giới thiệu
 
-Repository tổng hợp các bài tập thực hành môn **CSE122 – Web cơ bản**, gồm 24 bài: `ex01`–`ex24`.
+Repository tổng hợp các bài tập thực hành môn **CSE122 – Web cơ bản**, gồm 30 bài: `ex01`–`ex30`.
 Mỗi bài là một trang web hoàn chỉnh viết bằng HTML + CSS (một số bài có thêm JavaScript), rèn luyện các kỹ năng:
 
 - Định dạng văn bản, thơ, danh sách (`ex01`, `ex18`)
-- Bảng biểu và bảng giá (`ex06`, `ex12`, `ex24`)
+- Bảng biểu và bảng giá (`ex06`, `ex12`, `ex24`, `ex29`, `ex30`)
 - Hình ảnh, thư viện ảnh với `figure` / `figcaption` (`ex11`, `ex14`, `ex23`)
 - Đồng hồ số ghép từ ảnh chữ số (`ex13`)
-- Biểu mẫu liên hệ (`ex10`)
+- Biểu mẫu liên hệ, đăng ký (`ex10`, `ex17`, `ex26`)
 - Bố cục trang nhiều vùng (`ex21`)
+- Thanh điều hướng (navbar) và bố cục lưới CSS Grid (`ex25`)
 - CSS Filter (`ex20`), CSS Variables + JavaScript cho chế độ Sáng / Tối (`ex22`)
 - JavaScript thuần: máy tính đơn giản, danh sách việc cần làm, kiểm tra biểu mẫu (`ex15`–`ex17`)
-- Trang giới thiệu địa danh, công ty, sản phẩm (`ex02`–`ex05`, `ex07`–`ex09`, `ex19`)
+- Trang giới thiệu địa danh, công ty, sản phẩm (`ex02`–`ex05`, `ex07`–`ex09`, `ex19`, `ex27`, `ex28`)
 
 ## Cấu trúc
 
 ```
 CSE-2551271120/
 ├── README.md
-└── ex01/ ... ex24/        # Mỗi thư mục là một bài tập
+└── ex01/ ... ex30/        # Mỗi thư mục là một bài tập
 ```
 
 Mỗi thư mục bài tập có dạng:
@@ -32,6 +33,8 @@ exNN/
 ├── js/script.js      # JavaScript riêng (ex12, ex13, ex15 – ex17, ex20, ex22)
 └── images/           # Ảnh dùng trong bài (nếu có)
 ```
+
+Riêng `ex25` – `ex30` hiện chỉ có `index.html` (kèm `images/` ở một số bài), chưa tách CSS/JS ra file riêng.
 
 ## Cách chạy
 
@@ -84,3 +87,9 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 | [ex22](ex22/index.html) | Chế độ Sáng / Tối (CSS Variables + JS) | — |
 | [ex23](ex23/index.html) | Thư viện ảnh hiệu ứng Hover | <img src="ex23/images/1-vinh-ha-long.jpg" width="180"> |
 | [ex24](ex24/index.html) | Bảng giá 3 gói (Pricing) | — |
+| [ex25](ex25/index.html) | Trang du lịch với Navbar & Grid | <img src="ex25/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex26](ex26/index.html) | Đăng ký tham gia CLB Lập trình Web | — |
+| [ex27](ex27/index.html) | Danh lam thắng cảnh | <img src="ex27/images/2-son-doong.jpg" width="180"> |
+| [ex28](ex28/index.html) | Khám phá điểm đến | <img src="ex28/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex29](ex29/index.html) | Danh sách sinh viên | — |
+| [ex30](ex30/index.html) | Bảng điều khiển — CSE.TLU Admin | — |
