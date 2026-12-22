@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh lam thắng cảnh</title>
+</head>
+<body>
+  <div class="container py-4">
+    <h1 class="page-title mb-4">Danh lam thắng cảnh</h1>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/2-son-doong.jpg" class="card-img-top card-img" alt="Hang Sơn Đoòng">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold">Hang Sơn Đoòng</h5>
+            <p class="card-text text-secondary">Hang động tự nhiên lớn nhất thế giới.</p>
+            <button type="button" class="btn btn-danger w-100 mt-auto" data-bs-toggle="modal" data-bs-target="#modal1">Chi tiết</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/5-mekong.jpg" class="card-img-top card-img" alt="Đồng bằng sông Cửu Long">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold">ĐBSCL</h5>
+            <p class="card-text text-secondary">Miệt vườn sông nước trù phú.</p>
+            <button type="button" class="btn btn-danger w-100 mt-auto" data-bs-toggle="modal" data-bs-target="#modal2">Chi tiết</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/6-phong-nha.jpg" class="card-img-top card-img" alt="Động Phong Nha">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold">Động Phong Nha</h5>
+            <p class="card-text text-secondary">Hệ thống hang động kỳ vĩ.</p>
+            <button type="button" class="btn btn-danger w-100 mt-auto" data-bs-toggle="modal" data-bs-target="#modal3">Chi tiết</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion mt-5" id="accordionDuLich">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#kn1">
+            Kinh nghiệm du lịch
+          </button>
+        </h2>
+        <div id="kn1" class="accordion-collapse collapse show" data-bs-parent="#accordionDuLich">
+          <div class="accordion-body">Chuẩn bị giấy tờ, đặt tour sớm, mang theo thuốc chống côn trùng.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kn2">
+            Chi phí dự kiến
+          </button>
+        </h2>
+        <div id="kn2" class="accordion-collapse collapse" data-bs-parent="#accordionDuLich">
+          <div class="accordion-body">Chi phí dự kiến từ 1.500.000 đến 2.500.000 VNĐ cho chuyến đi 3 ngày 2 đêm, bao gồm vé tham quan và ăn uống, chưa bao gồm chi phí di chuyển.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modal1Label">Hang Sơn Đoòng</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/2-son-doong.jpg" class="modal-img mb-3" alt="Hang Sơn Đoòng">
+          <p>Hang Sơn Đoòng thuộc Vườn quốc gia Phong Nha - Kẻ Bàng, tỉnh Quảng Bình, là hang động tự nhiên lớn nhất thế giới với chiều dài gần 9 km và thể tích ước tính 38,5 triệu m³. Bên trong hang có sông ngầm và cả rừng nguyên sinh.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-success">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modal2Label">Đồng bằng sông Cửu Long</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/5-mekong.jpg" class="modal-img mb-3" alt="Đồng bằng sông Cửu Long">
+          <p>Đồng bằng sông Cửu Long (ĐBSCL) là vùng đất trù phú bậc nhất cả nước với hệ thống sông ngòi chằng chịt. Nơi đây nổi tiếng với chợ nổi Cái Răng, những miệt vườn trái cây và nét văn hóa miền Tây sông nước độc đáo.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-success">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modal3Label">Động Phong Nha</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/6-phong-nha.jpg" class="modal-img mb-3" alt="Động Phong Nha">
+          <p>Động Phong Nha nằm trong Vườn quốc gia Phong Nha - Kẻ Bàng, tỉnh Quảng Bình, nổi tiếng với hệ thống hang động kỳ vĩ, sông ngầm dài và những khối thạch nhũ lộng lẫy, được mệnh danh là "Thiên Nam đệ nhất động".</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-success">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

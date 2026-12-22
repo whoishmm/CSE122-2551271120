@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khám phá điểm đến</title>
+</head>
+<body>
+  <main class="page">
+    <h1 class="page-title text-center mb-4">Khám phá điểm đến</h1>
+
+    <div id="demoCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long">
+          <div class="carousel-caption">
+            <h5>Vịnh Hạ Long</h5>
+            <p>Di sản thiên nhiên thế giới</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng">
+          <div class="carousel-caption">
+            <h5>Hang Sơn Đoòng</h5>
+            <p>Hang động lớn nhất thế giới</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc">
+          <div class="carousel-caption">
+            <h5>Thác Bản Giốc</h5>
+            <p>Thác nước hùng vĩ vùng Đông Bắc</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#demoCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Trước</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#demoCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Sau</span>
+      </button>
+    </div>
+
+    <ul class="nav nav-pills justify-content-center gap-2 mb-3" id="tourTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="gt-tab" data-bs-toggle="pill" data-bs-target="#gioi-thieu" type="button" role="tab" aria-controls="gioi-thieu" aria-selected="true">Giới thiệu</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="lt-tab" data-bs-toggle="pill" data-bs-target="#lich-trinh" type="button" role="tab" aria-controls="lich-trinh" aria-selected="false">Lịch trình</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="cp-tab" data-bs-toggle="pill" data-bs-target="#chi-phi" type="button" role="tab" aria-controls="chi-phi" aria-selected="false">Chi phí</button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="tourTabsContent">
+      <div class="tab-pane fade show active" id="gioi-thieu" role="tabpanel" aria-labelledby="gt-tab" tabindex="0">
+        <h5 class="tab-title">Giới thiệu tour</h5>
+        <p>Tour 3 ngày 2 đêm khám phá các danh thắng miền Bắc, khởi hành hằng tuần.</p>
+        <p>Hành trình đưa bạn đến Vịnh Hạ Long — Di sản thiên nhiên thế giới, Hang Sơn Đoòng — hang động lớn nhất hành tinh và Thác Bản Giốc — một trong những thác nước đẹp nhất Đông Nam Á. Đội ngũ hướng dẫn viên nhiệt tình, lịch trình hợp lý, phù hợp cho gia đình và nhóm bạn.</p>
+      </div>
+      <div class="tab-pane fade" id="lich-trinh" role="tabpanel" aria-labelledby="lt-tab" tabindex="0">
+        <h5 class="tab-title">Lịch trình 3 ngày 2 đêm</h5>
+        <ul>
+          <li><strong>Ngày 1:</strong> Hà Nội — Vịnh Hạ Long; tham quan hang Sửng Sốt, chèo kayak, nghỉ đêm tại Hạ Long.</li>
+          <li><strong>Ngày 2:</strong> Khám phá Hang Sơn Đoòng và vườn quốc gia Phong Nha — Kẻ Bàng, nghỉ đêm tại Quảng Bình.</li>
+          <li><strong>Ngày 3:</strong> Di chuyển lên Cao Bằng, check-in Thác Bản Giốc, trở về Hà Nội kết thúc tour.</li>
+        </ul>
+      </div>
+      <div class="tab-pane fade" id="chi-phi" role="tabpanel" aria-labelledby="cp-tab" tabindex="0">
+        <h5 class="tab-title">Chi phí dự kiến</h5>
+        <ul>
+          <li>Giá tour trọn gói: <strong>3.490.000 VNĐ/khách</strong>.</li>
+          <li>Bao gồm: xe du lịch đời mới, khách sạn 3 sao, 2 bữa chính mỗi ngày, vé tham quan.</li>
+          <li>Không bao gồm: đồ uống, chi phí cá nhân và các khoản phát sinh ngoài chương trình.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

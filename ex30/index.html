@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bảng điều khiển — CSE.TLU Admin</title>
+</head>
+<body>
+  <div class="dash">
+    <aside class="sidebar">
+      <div class="brand">CSE.TLU Admin</div>
+      <ul class="menu">
+        <li><a class="active" href="#">Tổng quan</a></li>
+        <li><a href="#">Sinh viên</a></li>
+        <li><a href="#">Bài nộp</a></li>
+        <li><a href="#">Báo cáo</a></li>
+        <li><a href="#">Cài đặt</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+        <h1 class="main-title mb-0">Bảng điều khiển</h1>
+        <div class="d-flex gap-2">
+          <button class="btn btn-warning" type="button">3 bài mới</button>
+          <button class="btn btn-info" type="button">Xuất báo cáo</button>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-3">
+          <div class="card stat-card p-3 h-100">
+            <p class="stat-label">Sinh viên</p>
+            <p class="stat-value">128</p>
+            <div class="progress progress-thin">
+              <div class="progress-bar progress-bar-blue" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card p-3 h-100">
+            <p class="stat-label">Đã nộp</p>
+            <p class="stat-value">96</p>
+            <div class="progress progress-thin">
+              <div class="progress-bar progress-bar-green" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card p-3 h-100">
+            <p class="stat-label">Chưa nộp</p>
+            <p class="stat-value">32</p>
+            <div class="progress progress-thin">
+              <div class="progress-bar progress-bar-red" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card p-3 h-100">
+            <p class="stat-label">Điểm TB</p>
+            <p class="stat-value">7.8</p>
+            <div class="progress progress-thin">
+              <div class="progress-bar progress-bar-yellow" role="progressbar" style="width: 78%" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="card chapter-card mt-4 p-3">
+        <h2 class="h5 mb-4">Tiến độ theo chương</h2>
+        <div class="chapter-row">
+          <p class="chapter-name">Chương 1 — HTML5</p>
+          <div class="progress chapter-progress">
+            <div class="progress-bar bg-success" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+          <span class="badge text-bg-success">100%</span>
+        </div>
+        <div class="chapter-row">
+          <p class="chapter-name">Chương 2 — JavaScript</p>
+          <div class="progress chapter-progress">
+            <div class="progress-bar bg-primary" role="progressbar" style="width: 87%" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+          <span class="badge text-bg-primary">87%</span>
+        </div>
+        <div class="chapter-row">
+          <p class="chapter-name">Chương 3 — CSS3</p>
+          <div class="progress chapter-progress">
+            <div class="progress-bar bg-info" role="progressbar" style="width: 74%" aria-valuenow="74" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+          <span class="badge text-bg-info">74%</span>
+        </div>
+        <div class="chapter-row">
+          <p class="chapter-name">Chương 4 — Bootstrap 5</p>
+          <div class="progress chapter-progress">
+            <div class="progress-bar bg-secondary" role="progressbar" style="width: 45%" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+          <span class="badge text-bg-secondary">45%</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 25 — Trang du lịch với Navbar &amp; Grid</title>
+
+</head>
+<body class="bg-body-tertiary">
+
+<nav class="navbar navbar-expand-lg bg-primary navbar-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">CSE.TLU Travel</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Đóng mở menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#diem-den">Điểm đến</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tour">Tour</a></li>
+        <li class="nav-item"><a class="nav-link" href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4 py-lg-5">
+
+  <section class="hero bg-white rounded-4 shadow-sm text-center p-4 p-lg-5 mb-4 mb-lg-5">
+    <h1 class="hero-title fw-bold">Khám phá Việt Nam</h1>
+    <p class="hero-lead mb-4">Hành trình qua những kỳ quan thiên nhiên đẹp nhất đất nước.</p>
+    <a href="#tour" class="btn btn-primary btn-lg px-4">Đặt tour ngay</a>
+  </section>
+
+  <section id="diem-den">
+    <div class="row g-4" id="tour">
+      <div class="col-md-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/1-vinh-ha-long.jpg" class="card-img-top" alt="Vịnh Hạ Long">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Vịnh Hạ Long</h2>
+            <p class="card-text">Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary btn-sm">Xem thêm</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/3-thac-ban-gioc.jpg" class="card-img-top" alt="Thác Bản Giốc">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Thác Bản Giốc</h2>
+            <p class="card-text">Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-outline-primary btn-sm">Xem thêm</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/4-fansipan.jpg" class="card-img-top" alt="Fansipan">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Fansipan</h2>
+            <p class="card-text">"Mái nhà Đông Dương", cao 3.147 m, thuộc Lào Cai.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-outline-primary btn-sm">Xem thêm</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer text-center py-4 mt-4" id="lien-he">
+  <div class="container">
+    <span>© 2026 CSE.TLU - Bootstrap 6</span>
+  </div>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký tham gia CLB Lập trình Web</title>
+</head>
+<body>
+  <div class="container py-5">
+    <div class="card form-card mx-auto">
+      <div class="card-header bg-success text-white text-center fw-bold fs-5">
+        Đăng ký tham gia CLB Lập trình Web
+      </div>
+      <div class="card-body p-4">
+        <form>
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label for="hoten" class="form-label">Họ và tên</label>
+              <input type="text" class="form-control" id="hoten" name="hoten" placeholder="Nguyễn Văn A" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="msv" class="form-label">Mã sinh viên</label>
+              <input type="text" class="form-control" id="msv" name="msv" placeholder="22xxxxxx" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="sv@tlu.edu.vn" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="sdt" class="form-label">Số điện thoại</label>
+              <input type="tel" class="form-control" id="sdt" name="sdt" placeholder="09xxxxxxxx" required>
+            </div>
+            <div class="col-12">
+              <span class="form-label d-block">Trình độ</span>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="trinhdo" id="coban" value="coban" checked>
+                <label class="form-check-label" for="coban">Cơ bản</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="trinhdo" id="kha" value="kha">
+                <label class="form-check-label" for="kha">Khá</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="trinhdo" id="tot" value="tot">
+                <label class="form-check-label" for="tot">Tốt</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <label for="lop" class="form-label">Chọn lớp</label>
+              <select class="form-select" id="lop" name="lop" required>
+                <option selected>67CNTT1</option>
+                <option>67CNTT2</option>
+                <option>67CNTT3</option>
+                <option>67CNTT4</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="camket" checked required>
+                <label class="form-check-label" for="camket">Tôi cam kết tự làm bài và quay video OBS</label>
+              </div>
+            </div>
+            <div class="col-12 d-flex justify-content-center gap-2 mt-2">
+              <button type="reset" class="btn btn-outline-secondary px-4">Nhập lại</button>
+              <button type="submit" class="btn btn-success px-4">Đăng ký</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
