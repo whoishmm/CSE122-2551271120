@@ -88,8 +88,8 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 | [ex23](ex23/index.html) | Thư viện ảnh hiệu ứng Hover | <img src="ex23/images/1-vinh-ha-long.jpg" width="180"> |
 | [ex24](ex24/index.html) | Bảng giá 3 gói (Pricing) | — |
 | [ex25](ex25/index.html) | Trang du lịch với Navbar & Grid | <img src="ex25/images/1-vinh-ha-long.jpg" width="180"> |
-| [ex26](ex26/index.html) | Đăng ký tham gia CLB Lập trình Web | — |
-| [ex27](ex27/index.html) | Danh lam thắng cảnh | <img src="ex27/images/2-son-doong.jpg" width="180"> |
-| [ex28](ex28/index.html) | Khám phá điểm đến | <img src="ex28/images/1-vinh-ha-long.jpg" width="180"> |
-| [ex29](ex29/index.html) | Danh sách sinh viên | — |
-| [ex30](ex30/index.html) | Bảng điều khiển — CSE.TLU Admin | — |
+| [ex26](ex26/index.html) |  Form đăng ký với Bootstrap | — |
+| [ex27](ex27/index.html) | Trang sản phẩm với Card, Modal & Accordion | <img src="ex27/images/2-son-doong.jpg" width="180"> |
+| [ex28](ex28/index.html) | Carousel & Tabs (Bootstrap) | <img src="ex28/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex29](ex29/index.html) | Bảng dữ liệu & Phân trang (Bootstrap) | — |
+| [ex30](ex30/index.html) | Bảng điều khiển (Bootstrap) | — |
