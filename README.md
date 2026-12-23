@@ -34,7 +34,7 @@ exNN/
 └── images/           # Ảnh dùng trong bài (nếu có)
 ```
 
-Riêng `ex25` – `ex30` hiện chỉ có `index.html` (kèm `images/` ở một số bài), chưa tách CSS/JS ra file riêng.
+Riêng `ex25` – `ex30` không tách CSS/JS riêng mà dùng Bootstrap 5.3.3 qua CDN; ex25, ex27, ex28 nạp thêm bundle JS để navbar, modal và pill hoạt động.
 
 ## Cách chạy
 
