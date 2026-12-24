@@ -34,7 +34,7 @@ exNN/
 └── images/           # Ảnh dùng trong bài (nếu có)
 ```
 
-Riêng `ex25` – `ex30` không tách CSS/JS riêng mà dùng Bootstrap 5.3.3 qua CDN; ex25, ex27, ex28 nạp thêm bundle JS để navbar, modal và pill hoạt động.
+Riêng `ex25` – `ex30` không tách CSS/JS riêng mà dùng Bootstrap 5.3.3 qua CDN, kèm bundle JS để các thành phần tương tác (navbar, modal, pill) hoạt động.
 
 ## Cách chạy
 
