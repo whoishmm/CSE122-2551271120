@@ -1,0 +1,102 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+.page-title {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.carousel {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.12);
+}
+
+.carousel-item img {
+  height: 340px;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-caption {
+  left: 10%;
+  right: 10%;
+  bottom: 24px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.carousel-caption h5 {
+  margin-bottom: 4px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.carousel-caption p {
+  margin-bottom: 0;
+  color: #ffffff;
+}
+
+.nav-pills .nav-link {
+  min-width: 140px;
+  color: #0d6efd;
+  background-color: #ffffff;
+  border: 1px solid #0d6efd;
+  border-radius: 50rem;
+  padding: 0.5rem 1.5rem;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: #e7f1ff;
+}
+
+.nav-pills .nav-link.active {
+  color: #ffffff;
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.tab-content {
+  padding: 24px 28px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 14px;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.08);
+}
+
+.tab-title {
+  margin-bottom: 12px;
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.tab-pane > p:last-child {
+  margin-bottom: 0;
+}
+
+.tab-pane p {
+  text-align: justify;
+}
+
+.tab-pane ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.tab-pane li {
+  margin-bottom: 8px;
+}
+
+.tab-pane li:last-child {
+  margin-bottom: 0;
+}

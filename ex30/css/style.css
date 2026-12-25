@@ -1,0 +1,156 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.dash {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background-color: #212529;
+  color: #ffffff;
+  padding: 20px 14px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 4px 8px 18px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu a {
+  display: block;
+  padding: 11px 14px;
+  border-radius: 8px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.menu a.active {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  background-color: #f4f6f9;
+}
+
+.main-title {
+  font-weight: 700;
+}
+
+.stat-card {
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.stat-label {
+  color: #6c757d;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.progress-thin {
+  height: 10px;
+}
+
+.progress-bar-blue {
+  background-color: #0d6efd;
+}
+
+.progress-bar-green {
+  background-color: #198754;
+}
+
+.progress-bar-red {
+  background-color: #dc3545;
+}
+
+.progress-bar-yellow {
+  background-color: #ffc107;
+}
+
+.chapter-card {
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.chapter-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.chapter-row:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-name {
+  width: 210px;
+  margin: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chapter-progress {
+  flex: 1;
+  height: 10px;
+}
+
+@media (max-width: 767.98px) {
+  .dash {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .menu a {
+    padding: 8px 12px;
+  }
+
+  .chapter-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chapter-name {
+    width: 100%;
+  }
+}
