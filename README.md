@@ -2,19 +2,12 @@
 
 ## Giới thiệu
 
-Repository tổng hợp các bài tập thực hành môn **CSE122 – Web cơ bản**, gồm 30 bài: `ex01`–`ex30`.
-Mỗi bài là một trang web hoàn chỉnh viết bằng HTML + CSS (một số bài có thêm JavaScript), rèn luyện các kỹ năng:
+Repository tổng hợp 30 bài thực hành môn **CSE122 – Web cơ bản**, từ `ex01` đến `ex30`. Mỗi bài có một trang HTML riêng và một tệp CSS riêng; một số bài có thêm JavaScript. Nhóm `ex25`–`ex30` kết hợp CSS riêng với Bootstrap 5.3.3.
 
-- Định dạng văn bản, thơ, danh sách (`ex01`, `ex18`)
-- Bảng biểu và bảng giá (`ex06`, `ex12`, `ex24`, `ex29`, `ex30`)
-- Hình ảnh, thư viện ảnh với `figure` / `figcaption` (`ex11`, `ex14`, `ex23`)
-- Đồng hồ số ghép từ ảnh chữ số (`ex13`)
-- Biểu mẫu liên hệ, đăng ký (`ex10`, `ex17`, `ex26`)
-- Bố cục trang nhiều vùng (`ex21`)
-- Thanh điều hướng (navbar) và bố cục lưới CSS Grid (`ex25`)
-- CSS Filter (`ex20`), CSS Variables + JavaScript cho chế độ Sáng / Tối (`ex22`)
-- JavaScript thuần: máy tính đơn giản, danh sách việc cần làm, kiểm tra biểu mẫu (`ex15`–`ex17`)
-- Trang giới thiệu địa danh, công ty, sản phẩm (`ex02`–`ex05`, `ex07`–`ex09`, `ex19`, `ex27`, `ex28`)
+- **HTML và CSS (`ex01`–`ex11`):** định dạng bài thơ, trang giới thiệu và quảng cáo, bảng món ăn, hồ sơ cá nhân, biểu mẫu liên hệ và thư viện ảnh.
+- **JavaScript thuần (`ex12`–`ex17`):** lịch, đồng hồ số bằng ảnh, chuyên đề kỳ quan thiên nhiên, máy tính, danh sách việc cần làm và kiểm tra biểu mẫu.
+- **Bố cục và hiệu ứng (`ex18`–`ex24`):** bài viết và danh sách, trang giới thiệu địa danh, bộ lọc ảnh, bố cục bốn vùng, chế độ sáng/tối, hiệu ứng khi rê chuột và bảng giá.
+- **Bootstrap (`ex25`–`ex30`):** thanh điều hướng và lưới Bootstrap, biểu mẫu đăng ký, card/modal/accordion, carousel/tabs, bảng dữ liệu và giao diện phân trang, bảng điều khiển.
 
 ## Cấu trúc
 
@@ -24,21 +17,22 @@ CSE-2551271120/
 └── ex01/ ... ex30/        # Mỗi thư mục là một bài tập
 ```
 
-Mỗi thư mục bài tập có dạng:
+Cấu trúc chung của một bài:
 
 ```
 exNN/
 ├── index.html        # Trang chính của bài
-├── css/style.css     # CSS riêng của bài
-├── js/script.js      # JavaScript riêng (ex12, ex13, ex15 – ex17, ex20, ex22)
-└── images/           # Ảnh dùng trong bài (nếu có)
+├── css/style.css     # CSS riêng, có trong cả 30 bài
+├── js/script.js      # Có ở một số bài
+└── images/           # Ảnh dùng trong bài, nếu có
 ```
 
-Riêng `ex25` – `ex30` không tách CSS/JS riêng mà dùng Bootstrap 5.3.3 qua CDN, kèm bundle JS để các thành phần tương tác (navbar, modal, pill) hoạt động.
+- **JavaScript viết riêng:** `ex12`–`ex17`, `ex20` và `ex22`.
+- **Bootstrap (`ex25`–`ex30`):** cả sáu bài đều có `css/style.css` riêng và tải Bootstrap 5.3.3 qua jsDelivr, gồm cả CSS và `bootstrap.bundle.min.js`. Nhóm này không có `js/script.js` riêng.
 
 ## Cách chạy
 
-Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
+Mỗi bài chạy trực tiếp trong trình duyệt, không cần bước build. Với `ex25`–`ex30`, cần kết nối Internet để trình duyệt tải Bootstrap từ CDN. Chọn một trong ba cách:
 
 1. **Mở trực tiếp:** nhấp đúp `index.html` của bài cần xem (hoặc chuột phải → *Open with* → trình duyệt).
 2. **VS Code + Live Server:** mở thư mục bài bằng VS Code rồi bấm *Go Live* để có reload tự động.
@@ -57,9 +51,9 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 - **Môn học:** CSE122 – Web cơ bản
 - **GitHub:** [whoishmm](https://github.com/whoishmm)
 
-## Screenshot
+## Danh sách bài tập và ảnh minh họa
 
-Ảnh minh họa nội dung của từng bài (ảnh nằm trong thư mục `images/` của bài đó):
+Mỗi liên kết trỏ đến trang `index.html` của bài tương ứng. Cột **Minh họa** hiển thị ảnh được dùng trong bài, không phải ảnh chụp giao diện; dấu `—` nghĩa là không có ảnh minh họa trong bảng.
 
 | Bài | Nội dung | Minh họa |
 | --- | --- | --- |
@@ -87,9 +81,9 @@ Không cần build hay cài đặt gì thêm, chọn một trong ba cách:
 | [ex22](ex22/index.html) | Chế độ Sáng / Tối (CSS Variables + JS) | — |
 | [ex23](ex23/index.html) | Thư viện ảnh hiệu ứng Hover | <img src="ex23/images/1-vinh-ha-long.jpg" width="180"> |
 | [ex24](ex24/index.html) | Bảng giá 3 gói (Pricing) | — |
-| [ex25](ex25/index.html) | Trang du lịch với Navbar & Grid | <img src="ex25/images/1-vinh-ha-long.jpg" width="180"> |
-| [ex26](ex26/index.html) |  Form đăng ký với Bootstrap | — |
-| [ex27](ex27/index.html) | Trang sản phẩm với Card, Modal & Accordion | <img src="ex27/images/2-son-doong.jpg" width="180"> |
-| [ex28](ex28/index.html) | Carousel & Tabs (Bootstrap) | <img src="ex28/images/1-vinh-ha-long.jpg" width="180"> |
-| [ex29](ex29/index.html) | Bảng dữ liệu & Phân trang (Bootstrap) | — |
-| [ex30](ex30/index.html) | Bảng điều khiển (Bootstrap) | — |
+| [ex25](ex25/index.html) | Trang du lịch với thanh điều hướng và lưới Bootstrap | <img src="ex25/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex26](ex26/index.html) | Biểu mẫu đăng ký với Bootstrap | — |
+| [ex27](ex27/index.html) | Trang sản phẩm với Card, Modal và Accordion | <img src="ex27/images/2-son-doong.jpg" width="180"> |
+| [ex28](ex28/index.html) | Carousel và Tabs với Bootstrap | <img src="ex28/images/1-vinh-ha-long.jpg" width="180"> |
+| [ex29](ex29/index.html) | Bảng dữ liệu và giao diện phân trang với Bootstrap | — |
+| [ex30](ex30/index.html) | Bảng điều khiển với Bootstrap | — |
